@@ -8603,6 +8603,53 @@ __metadata:
   languageName: node
   linkType: hard
 
+"jl-hidecode-ui-tests@workspace:ui-tests":
+  version: 0.0.0-use.local
+  resolution: "jl-hidecode-ui-tests@workspace:ui-tests"
+  dependencies:
+    "@jupyterlab/galata": ^5.0.0
+    "@playwright/test": ^1.32.0
+  languageName: unknown
+  linkType: soft
+
+"jl-hidecode@workspace:.":
+  version: 0.0.0-use.local
+  resolution: "jl-hidecode@workspace:."
+  dependencies:
+    "@jupyterlab/application": ^4.0.0
+    "@jupyterlab/apputils": ^4.0.0
+    "@jupyterlab/builder": ^4.0.0
+    "@jupyterlab/cells": ^4.0.0
+    "@jupyterlab/notebook": ^4.0.0
+    "@jupyterlab/settingregistry": ^4.0.0
+    "@jupyterlab/testutils": ^4.0.0
+    "@jupyterlab/ui-components": ^4.0.0
+    "@lumino/coreutils": ^2.0.0
+    "@types/jest": ^29.2.0
+    "@types/json-schema": ^7.0.11
+    "@types/react": ^18.0.26
+    "@typescript-eslint/eslint-plugin": ^5.55.0
+    "@typescript-eslint/parser": ^5.55.0
+    css-loader: ^6.7.1
+    eslint: ^8.36.0
+    eslint-config-prettier: ^8.7.0
+    eslint-plugin-prettier: ^4.2.1
+    jest: ^29.2.0
+    npm-run-all: ^4.1.5
+    prettier: ^2.8.7
+    rimraf: ^4.4.1
+    source-map-loader: ^1.0.2
+    style-loader: ^3.3.1
+    stylelint: ^14.9.1
+    stylelint-config-prettier: ^9.0.4
+    stylelint-config-recommended: ^8.0.0
+    stylelint-config-standard: ^26.0.0
+    stylelint-prettier: ^2.0.0
+    typescript: ~5.0.2
+    yjs: ^13.5.0
+  languageName: unknown
+  linkType: soft
+
 "js-tokens@npm:^3.0.0 || ^4.0.0, js-tokens@npm:^4.0.0":
   version: 4.0.0
   resolution: "js-tokens@npm:4.0.0"
@@ -8778,53 +8825,6 @@ __metadata:
   checksum: 0b40f712900ad0c846681ea2db23b6684b9d5eedf55807b4708c656f5894b63507d0e28ae10aa1bddbea551241035afe62b6df0800fc94c2e2806a7f3adecd7c
   languageName: node
   linkType: hard
-
-"jupyterlab-hidecode-ui-tests@workspace:ui-tests":
-  version: 0.0.0-use.local
-  resolution: "jupyterlab-hidecode-ui-tests@workspace:ui-tests"
-  dependencies:
-    "@jupyterlab/galata": ^5.0.0
-    "@playwright/test": ^1.32.0
-  languageName: unknown
-  linkType: soft
-
-"jupyterlab-hidecode@workspace:.":
-  version: 0.0.0-use.local
-  resolution: "jupyterlab-hidecode@workspace:."
-  dependencies:
-    "@jupyterlab/application": ^4.0.0
-    "@jupyterlab/apputils": ^4.0.0
-    "@jupyterlab/builder": ^4.0.0
-    "@jupyterlab/cells": ^4.0.0
-    "@jupyterlab/notebook": ^4.0.0
-    "@jupyterlab/settingregistry": ^4.0.0
-    "@jupyterlab/testutils": ^4.0.0
-    "@jupyterlab/ui-components": ^4.0.0
-    "@lumino/coreutils": ^2.0.0
-    "@types/jest": ^29.2.0
-    "@types/json-schema": ^7.0.11
-    "@types/react": ^18.0.26
-    "@typescript-eslint/eslint-plugin": ^5.55.0
-    "@typescript-eslint/parser": ^5.55.0
-    css-loader: ^6.7.1
-    eslint: ^8.36.0
-    eslint-config-prettier: ^8.7.0
-    eslint-plugin-prettier: ^4.2.1
-    jest: ^29.2.0
-    npm-run-all: ^4.1.5
-    prettier: ^2.8.7
-    rimraf: ^4.4.1
-    source-map-loader: ^1.0.2
-    style-loader: ^3.3.1
-    stylelint: ^14.9.1
-    stylelint-config-prettier: ^9.0.4
-    stylelint-config-recommended: ^8.0.0
-    stylelint-config-standard: ^26.0.0
-    stylelint-prettier: ^2.0.0
-    typescript: ~5.0.2
-    yjs: ^13.5.0
-  languageName: unknown
-  linkType: soft
 
 "katex@npm:^0.16.22":
   version: 0.16.25

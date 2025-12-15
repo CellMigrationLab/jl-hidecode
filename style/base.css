@@ -3,11 +3,11 @@
     https://jupyterlab.readthedocs.io/en/stable/developer/css.html
 */
 
-.jp-jupyterlab-hidecode-locked .jp-input-placeholder {
+.jp-jl-hidecode-locked .jp-input-placeholder {
   font-style: italic;
 }
 
-.jp-jupyterlab-hidecode-locked .jp-collapser {
+.jp-jl-hidecode-locked .jp-collapser {
   position: relative;
 }
 

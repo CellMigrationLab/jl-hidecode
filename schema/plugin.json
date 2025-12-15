@@ -1,12 +1,12 @@
 {
   "jupyter.lab.shortcuts": [
     {
-      "command": "jupyterlab-hidecode:toggle-active-cell",
+      "command": "jl-hidecode:toggle-active-cell",
       "keys": ["Accel Shift H"],
       "selector": ".jp-Notebook:focus"
     }
   ],
-  "title": "jupyterlab-hidecode",
+  "title": "jl-hidecode",
   "description": "Configure how JupyterLab Hide Code hides cell inputs.",
   "type": "object",
   "properties": {

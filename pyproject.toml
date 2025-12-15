@@ -3,7 +3,7 @@ requires = ["hatchling>=1.18.0", "jupyterlab>=4.0.0,<5", "hatch-nodejs-version"]
 build-backend = "hatchling.build"
 
 [project]
-name = "jupyterlab_hidecode"
+name = "jl-hidecode"
 readme = "README.md"
 license = { file = "LICENSE" }
 requires-python = ">=3.8"
@@ -32,24 +32,24 @@ source = "nodejs"
 fields = ["description", "authors", "urls"]
 
 [tool.hatch.build.targets.sdist]
-artifacts = ["jupyterlab_hidecode/labextension"]
+artifacts = ["jl_hidecode/labextension"]
 exclude = [".github", "binder"]
 
 [tool.hatch.build.targets.wheel.shared-data]
-"jupyterlab_hidecode/labextension" = "share/jupyter/labextensions/jupyterlab-hidecode"
-"install.json" = "share/jupyter/labextensions/jupyterlab-hidecode/install.json"
+"jl_hidecode/labextension" = "share/jupyter/labextensions/jl-hidecode"
+"install.json" = "share/jupyter/labextensions/jl-hidecode/install.json"
 
 [tool.hatch.build.hooks.version]
-path = "jupyterlab_hidecode/_version.py"
+path = "jl_hidecode/_version.py"
 
 [tool.hatch.build.hooks.jupyter-builder]
 dependencies = ["hatch-jupyter-builder>=0.5"]
 build-function = "hatch_jupyter_builder.npm_builder"
 ensured-targets = [
-    "jupyterlab_hidecode/labextension/static/style.js",
-    "jupyterlab_hidecode/labextension/package.json",
+    "jl_hidecode/labextension/static/style.js",
+    "jl_hidecode/labextension/package.json",
 ]
-skip-if-exists = ["jupyterlab_hidecode/labextension/static/style.js"]
+skip-if-exists = ["jl_hidecode/labextension/static/style.js"]
 
 [tool.hatch.build.hooks.jupyter-builder.build-kwargs]
 build_cmd = "build:prod"
@@ -59,7 +59,7 @@ npm = ["jlpm"]
 build_cmd = "install:extension"
 npm = ["jlpm"]
 source_dir = "src"
-build_dir = "jupyterlab_hidecode/labextension"
+build_dir = "jl_hidecode/labextension"
 
 [tool.jupyter-releaser.options]
 version_cmd = "hatch version"

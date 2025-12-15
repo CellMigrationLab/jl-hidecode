@@ -1,6 +1,6 @@
 # JupyterLab Hide Code
 
-[![jupyterlab-hidecode](https://labextensions.dev/api/badge/jupyterlab-hidecode?metric=downloads&leftColor=%23555&rightColor=%23F37620&style=flat)](https://labextensions.dev/extensions/jupyterlab-hidecode)
+[![jl-hidecode](https://labextensions.dev/api/badge/jl-hidecode?metric=downloads&leftColor=%23555&rightColor=%23F37620&style=flat)](https://labextensions.dev/extensions/jl-hidecode)
 
 A JupyterLab extension to hide/show notebook inputs (permanently, without accidental uncollapse) with a Colab-like play button.
 
@@ -31,7 +31,7 @@ When a cell is hidden/locked, a small "play" button appears next to the cell's c
 To install the extension, execute:
 
 ```bash
-pip install jupyterlab_hidecode
+pip install jl-hidecode
 ```
 
 ## Uninstall
@@ -39,5 +39,5 @@ pip install jupyterlab_hidecode
 To remove the extension, execute:
 
 ```bash
-pip uninstall jupyterlab_hidecode
+pip uninstall jl-hidecode
 ```

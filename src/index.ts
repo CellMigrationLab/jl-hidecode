@@ -13,8 +13,8 @@ import { ISettingRegistry } from '@jupyterlab/settingregistry';
 import { JSONExt, JSONObject, JSONValue } from '@lumino/coreutils';
 
 namespace CommandIDs {
-  export const toggleActiveCell = 'jupyterlab-hidecode:toggle-active-cell';
-  export const applyHideTag = 'jupyterlab-hidecode:apply-hide-tag';
+  export const toggleActiveCell = 'jl-hidecode:toggle-active-cell';
+  export const applyHideTag = 'jl-hidecode:apply-hide-tag';
 }
 
 interface IHidecodeSettings {
@@ -28,7 +28,7 @@ const DEFAULT_SETTINGS: IHidecodeSettings = {
 };
 
 const HIDECODE_META_KEY = 'jupyterlabHideCode';
-const LOCKED_CLASS = 'jp-jupyterlab-hidecode-locked';
+const LOCKED_CLASS = 'jp-jl-hidecode-locked';
 const RUN_BUTTON_CLASS = 'jp-jupyterlab-run-button';
 const RUN_BUTTON_RUNNING_CLASS = 'jp-jupyterlab-run-button-running';
 const collapserWatchers = new WeakMap<Cell, MutationObserver>();
@@ -39,7 +39,7 @@ type HidecodeMeta = {
 };
 
 const plugin: JupyterFrontEndPlugin<void> = {
-  id: 'jupyterlab-hidecode:plugin',
+  id: 'jl-hidecode:plugin',
   description:
     'Hide/show notebook inputs and surface JupyterLab Hide Code-style parameter widgets in JupyterLab.',
   autoStart: true,
@@ -51,7 +51,7 @@ const plugin: JupyterFrontEndPlugin<void> = {
     palette: ICommandPalette,
     settingRegistry: ISettingRegistry | null
   ) => {
-    console.log('JupyterLab extension jupyterlab-hidecode is activated!');
+    console.log('JupyterLab extension jl-hidecode is activated!');
 
     let settingsSnapshot: IHidecodeSettings = { ...DEFAULT_SETTINGS };
 
@@ -81,10 +81,7 @@ const plugin: JupyterFrontEndPlugin<void> = {
           loaded.changed.connect(() => syncSettings(loaded));
         })
         .catch(reason => {
-          console.error(
-            'Failed to load settings for jupyterlab-hidecode.',
-            reason
-          );
+          console.error('Failed to load settings for jl-hidecode.', reason);
         });
     }
 

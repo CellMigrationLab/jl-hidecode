@@ -37,7 +37,7 @@ jobs:
         python -m pip install .[test]
 
         jupyter labextension list
-        jupyter labextension list 2>&1 | grep -ie "jupyterlab-hidecode.*OK"
+        jupyter labextension list 2>&1 | grep -ie "jl-hidecode.*OK"
         python -m jupyterlab.browser_check
 
     - name: Package the extension
@@ -46,13 +46,13 @@ jobs:
 
         pip install build
         python -m build
-        pip uninstall -y "jupyterlab_hidecode" jupyterlab
+        pip uninstall -y "jl-hidecode" jupyterlab
 
     - name: Upload extension packages
       uses: actions/upload-artifact@v4
       with:
         name: extension-artifacts
-        path: dist/jupyterlab_hidecode*
+        path: dist/jl_hidecode*
         if-no-files-found: error
 
   test_isolated:
@@ -75,11 +75,11 @@ jobs:
         sudo rm -rf $(which node)
         sudo rm -rf $(which node)
 
-        pip install "jupyterlab>=4.0.0,<5" jupyterlab_hidecode*.whl
+        pip install "jupyterlab>=4.0.0,<5" jl_hidecode*.whl
 
 
         jupyter labextension list
-        jupyter labextension list 2>&1 | grep -ie "jupyterlab-hidecode.*OK"
+        jupyter labextension list 2>&1 | grep -ie "jl-hidecode.*OK"
         python -m jupyterlab.browser_check --no-browser-test
 
   integration-tests:
@@ -105,7 +105,7 @@ jobs:
     - name: Install the extension
       run: |
         set -eux
-        python -m pip install "jupyterlab>=4.0.0,<5" jupyterlab_hidecode*.whl
+        python -m pip install "jupyterlab>=4.0.0,<5" jl_hidecode*.whl
 
     - name: Install dependencies
       working-directory: ui-tests
@@ -133,7 +133,7 @@ jobs:
       if: always()
       uses: actions/upload-artifact@v4
       with:
-        name: jupyterlab_hidecode-playwright-tests
+        name: jl-hidecode-playwright-tests
         path: |
           ui-tests/test-results
           ui-tests/playwright-report

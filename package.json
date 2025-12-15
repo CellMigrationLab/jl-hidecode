@@ -1,5 +1,5 @@
 {
-  "name": "jupyterlab-hidecode",
+  "name": "jl-hidecode",
   "version": "0.0.1",
   "description": "Hide/show notebook inputs with a Colab-like play button parameter widgets in JupyterLab.",
   "keywords": [
@@ -7,9 +7,9 @@
     "jupyterlab",
     "jupyterlab-extension"
   ],
-  "homepage": "https://github.com/CellMigrationLab/jupyterlab-hidecode",
+  "homepage": "https://github.com/CellMigrationLab/jl-hidecode",
   "bugs": {
-    "url": "https://github.com/CellMigrationLab/jupyterlab-hidecode/issues"
+    "url": "https://github.com/CellMigrationLab/jl-hidecode/issues"
   },
   "license": "BSD-3-Clause",
   "author": {
@@ -26,7 +26,7 @@
   "style": "style/index.css",
   "repository": {
     "type": "git",
-    "url": "https://github.com/CellMigrationLab/jupyterlab-hidecode.git"
+    "url": "https://github.com/CellMigrationLab/jl-hidecode.git"
   },
   "workspaces": [
     "ui-tests"
@@ -41,14 +41,14 @@
     "clean": "jlpm clean:lib",
     "clean:lib": "rimraf lib tsconfig.tsbuildinfo",
     "clean:lintcache": "rimraf .eslintcache .stylelintcache",
-    "clean:labextension": "rimraf jupyterlab_hidecode/labextension jupyterlab_hidecode/_version.py",
+    "clean:labextension": "rimraf jl_hidecode/labextension jl_hidecode/_version.py",
     "clean:all": "jlpm clean:lib && jlpm clean:labextension && jlpm clean:lintcache",
     "eslint": "jlpm eslint:check --fix",
     "eslint:check": "eslint . --cache --ext .ts,.tsx",
     "install:extension": "jlpm build",
     "lint": "jlpm stylelint && jlpm prettier && jlpm eslint",
     "lint:check": "jlpm stylelint:check && jlpm prettier:check && jlpm eslint:check",
-    "prettier": "prettier --write src/index.ts ui-tests/tests/jupyterlab_hidecode.spec.ts",
+    "prettier": "prettier --write src/index.ts ui-tests/tests/jl_hidecode.spec.ts",
     "prettier:base": "prettier \"**/*{.ts,.tsx,.js,.jsx,.css,.json,.md}\"",
     "prettier:check": "jlpm prettier:base --check",
     "stylelint": "jlpm stylelint:check --fix",
@@ -103,7 +103,7 @@
   },
   "jupyterlab": {
     "extension": true,
-    "outputDir": "jupyterlab_hidecode/labextension",
+    "outputDir": "jl_hidecode/labextension",
     "schemaDir": "schema"
   },
   "eslintIgnore": [

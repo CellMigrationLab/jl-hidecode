@@ -1,5 +1,24 @@
 const jestJupyterLab = require('@jupyterlab/testutils/lib/jest-config');
 
+// Provide a File implementation when Node.js doesn't expose it globally.
+if (typeof File === 'undefined') {
+  try {
+    const { File: NodeFile } = require('node:buffer');
+    if (NodeFile) {
+      global.File = NodeFile;
+    }
+  } catch (error) {
+    try {
+      const { File: UndiciFile } = require('undici');
+      if (UndiciFile) {
+        global.File = UndiciFile;
+      }
+    } catch {
+      // ignore; @jupyterlab/testing will fail loudly if File remains undefined
+    }
+  }
+}
+
 const esModules = [
   '@codemirror',
   '@jupyter/ydoc',

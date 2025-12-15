@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testsuites name="jest tests" tests="1" failures="0" errors="0" time="5.877">
-  <testsuite name="jupyterlab-hidecode" errors="0" failures="0" skipped="0" timestamp="2025-11-26T08:24:17" time="3.903" tests="1">
-    <testcase classname="jupyterlab-hidecode should be tested" name="jupyterlab-hidecode should be tested" time="0.005">
+<testsuites name="jest tests" tests="1" failures="0" errors="0" time="5.286">
+  <testsuite name="jl-hidecode" errors="0" failures="0" skipped="0" timestamp="2025-12-15T17:21:09" time="3.606" tests="1">
+    <testcase classname="jl-hidecode should be tested" name="jl-hidecode should be tested" time="0.007">
     </testcase>
   </testsuite>
 </testsuites>
