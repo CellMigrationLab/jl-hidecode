@@ -11,7 +11,7 @@
   "bugs": {
     "url": "https://github.com/CellMigrationLab/jl-hidecode/issues"
   },
-  "license": "BSD-3-Clause",
+  "license": "MIT",
   "author": {
     "name": "CellMigrationLab",
     "email": "jacquemetlab@gmail.com"
